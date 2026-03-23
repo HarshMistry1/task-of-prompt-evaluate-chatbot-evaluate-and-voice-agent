@@ -1,0 +1,7 @@
+langchain
+python-dotenv
+numpy
+pandas
+langsmith
+langchain-community
+langchain-ollama

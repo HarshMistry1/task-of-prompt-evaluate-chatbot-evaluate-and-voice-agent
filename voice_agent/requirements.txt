@@ -1,0 +1,10 @@
+langchain
+langchain-core
+soundfile
+librosa
+sounddevice
+faster-whisper
+langchain-ollama
+kokoro
+numpy<=2.0
+python-dotenv

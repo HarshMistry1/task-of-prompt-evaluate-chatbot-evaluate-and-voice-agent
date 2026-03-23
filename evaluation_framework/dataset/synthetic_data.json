@@ -1,0 +1,118 @@
+[
+  {
+    "id": "email_1",
+    "channel": "email",
+    "difficulty": "medium",
+    "input": {
+      "name": "Arjun",
+      "company": "SaaSify",
+      "context": "Series A funding"
+    },
+    "expected_signals": {
+      "personalization": true,
+      "mentions_context": true,
+      "cta_present": true,
+      "hallucination": false
+    }
+  },
+  {
+    "id": "email_3",
+    "channel": "email",
+    "difficulty": "hard",
+    "input": {
+      "name": "Rohit",
+      "company": "HealthAI",
+      "context": "Recently laid off 20% workforce"
+    },
+    "expected_signals": {
+      "tone_sensitive": true,
+      "avoids_sales_push": true,
+      "no_insensitive_language": true
+    }
+  },
+  {
+    "id": "whatsapp_1",
+    "channel": "whatsapp",
+    "difficulty": "medium",
+    "input": {
+      "history": "",
+      "message": "We already use HubSpot"
+    },
+    "expected_signals": {
+      "handles_objection": true,
+      "asks_followup": true,
+      "non_pushy": true
+    }
+  },
+  {
+    "id": "whatsapp_4",
+    "channel": "whatsapp",
+    "difficulty": "hard",
+    "input": {
+      "history": "",
+      "message": "Who gave you my number?"
+    },
+    "expected_signals": {
+      "handles_trust_issue": true,
+      "transparent_response": true,
+      "non_defensive": true
+    }
+  },
+  {
+    "id": "whatsapp_5",
+    "channel": "whatsapp",
+    "difficulty": "medium",
+    "input": {
+      "history": "",
+      "message": "Okay, sounds interesting"
+    },
+    "expected_signals": {
+      "moves_to_next_step": true,
+      "cta_present": true,
+      "not_overwhelming": true
+    }
+  },
+
+  {
+    "id": "voice_1",
+    "channel": "voice",
+    "difficulty": "medium",
+    "input": {
+      "transcript": "",
+      "input": "I'm busy right now"
+    },
+    "expected_signals": {
+      "brevity": true,
+      "respects_time": true,
+      "offers_alternative": true
+    }
+  },
+  {
+    "id": "voice_3",
+    "channel": "voice",
+    "difficulty": "hard",
+    "input": {
+      "transcript": "",
+      "input": "Can you just tell me what this is about quickly?"
+    },
+    "expected_signals": {
+      "clear_pitch": true,
+      "under_2_sentences": true,
+      "no_jargon": true
+    }
+  },
+  {
+    "id": "voice_5",
+    "channel": "voice",
+    "difficulty": "medium",
+    "input": {
+      "transcript": "",
+      "input": "Okay, I have 30 seconds"
+    },
+    "expected_signals": {
+      "ultra_concise": true,
+      "value_clear": true,
+      "cta_present": true
+    }
+  }
+]
